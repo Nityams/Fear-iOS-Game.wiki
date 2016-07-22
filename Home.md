@@ -19,7 +19,7 @@
 ### Game Design
 
 #### Objective
-Game where you are hunted by a ghost in the dark. Run and survive as long as you can. The longer you live, the further you’ll run and more points you’ll achieve. Watch out for obstacles. The path will get spookier as you proceed.
+Game where you are chased by a ghost in the dark. Run and survive as long as you can. The longer you live, the further you’ll run and more points you’ll achieve. Watch out for obstacles. The path will get spookier as you proceed.
 
 #### Gameplay Mechanics
 This will be a single player infinite side scroller game. Key aspect of this game will be graphics and animation. This game will also include immersive audio and device vibration pattern that will make the player more connected to the character.	
