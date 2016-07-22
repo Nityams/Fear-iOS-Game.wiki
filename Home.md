@@ -76,7 +76,7 @@ Contains MVP Scenes with less graphics and animation. This will include gameplay
 #### Week 2
 * Core game play ready.
 * Adding lightning and better parallax scrolling.
-* Storing player scores.
+* Storing player's score.
 * User testing and implementing the feedbacks.
 
 #### Week 3
