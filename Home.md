@@ -91,6 +91,7 @@ Contains MVP Scenes with less graphics and animation. This will include gameplay
 * Animation Polish
 * Audio Polish
 * Gameplay polish
+* Integrate Mixpanel 
 * improving on gameplay after user feedbacks.
 * Shipping the game
 
